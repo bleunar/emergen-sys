@@ -59,7 +59,7 @@ Citizens (Verified) has access to:
 - Web Applications
 	- Community Reporting
 	- Incident Monitoring
-	- Incident Reporting
+	- Incident Reports
 	- Incident Responder
 - Mobile Applications
 	- Responders
